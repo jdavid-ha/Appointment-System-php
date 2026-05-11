@@ -1,0 +1,347 @@
+/* ============================================
+   MEDICAL APP — Professional Health Theme
+   ============================================ */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ── Variables ── */
+:root {
+    --primary:       #0A6EBD;
+    --primary-dark:  #084F8A;
+    --primary-light: #E8F4FD;
+    --secondary:     #17A589;
+    --danger:        #C0392B;
+    --warning:       #E67E22;
+    --success:       #1E8449;
+    --gray-100:      #F8FAFC;
+    --gray-200:      #EEF2F7;
+    --gray-400:      #94A3B8;
+    --gray-600:      #475569;
+    --gray-800:      #1E293B;
+    --white:         #FFFFFF;
+    --shadow-sm:     0 1px 3px rgba(0,0,0,0.08);
+    --shadow-md:     0 4px 12px rgba(0,0,0,0.10);
+    --shadow-lg:     0 8px 24px rgba(0,0,0,0.12);
+    --radius:        8px;
+    --radius-lg:     12px;
+}
+
+/* ── Reset & Base ── */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--gray-100);
+    color: var(--gray-800);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ── Navbar ── */
+.navbar {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%) !important;
+    box-shadow: var(--shadow-md);
+    padding: 0.75rem 0;
+    border-bottom: 3px solid var(--secondary);
+}
+
+.navbar-brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: var(--white) !important;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar-brand::before {
+    content: '🏥';
+    font-size: 1.3rem;
+}
+
+.navbar .nav-link {
+    color: rgba(255,255,255,0.85) !important;
+    font-weight: 500;
+    font-size: 0.875rem;
+    padding: 0.5rem 1rem !important;
+    border-radius: var(--radius);
+    transition: all 0.2s ease;
+    letter-spacing: 0.2px;
+}
+
+.navbar .nav-link:hover {
+    color: var(--white) !important;
+    background: rgba(255,255,255,0.15);
+}
+
+/* ── Container ── */
+.container {
+    max-width: 1100px;
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+}
+
+/* ── Page Header ── */
+h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--gray-800);
+    letter-spacing: -0.3px;
+}
+
+/* ── Cards ── */
+.card {
+    border: none;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    background: var(--white);
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-body p {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--gray-200);
+    color: var(--gray-600);
+    font-size: 0.9rem;
+}
+
+.card-body p:last-child {
+    border-bottom: none;
+}
+
+.card-body p strong {
+    color: var(--gray-800);
+    font-weight: 600;
+    min-width: 120px;
+    display: inline-block;
+}
+
+/* ── Tables ── */
+.table {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    border: none;
+    margin-bottom: 0;
+}
+
+.table thead.table-dark th {
+    background: var(--primary-dark) !important;
+    color: var(--white);
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 0.9rem 1rem;
+    border: none;
+}
+
+.table tbody tr {
+    transition: background 0.15s ease;
+}
+
+.table tbody tr:hover {
+    background-color: var(--primary-light);
+}
+
+.table tbody td {
+    padding: 0.85rem 1rem;
+    vertical-align: middle;
+    border-color: var(--gray-200);
+    color: var(--gray-600);
+    font-size: 0.875rem;
+}
+
+.table tbody td:first-child {
+    font-weight: 600;
+    color: var(--gray-800);
+}
+
+/* ── Buttons ── */
+.btn {
+    font-weight: 500;
+    font-size: 0.85rem;
+    border-radius: var(--radius);
+    padding: 0.5rem 1.1rem;
+    transition: all 0.2s ease;
+    border: none;
+    letter-spacing: 0.2px;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+    box-shadow: 0 2px 6px rgba(10, 110, 189, 0.35);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    box-shadow: 0 4px 10px rgba(10, 110, 189, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: var(--gray-200);
+    color: var(--gray-600);
+}
+
+.btn-secondary:hover {
+    background: #DDE3EC;
+    color: var(--gray-800);
+}
+
+.btn-warning {
+    background: var(--warning);
+    color: var(--white);
+}
+
+.btn-warning:hover {
+    background: #CA6F1E;
+    color: var(--white);
+    transform: translateY(-1px);
+}
+
+.btn-danger {
+    background: var(--danger);
+    color: var(--white);
+}
+
+.btn-danger:hover {
+    background: #A93226;
+    color: var(--white);
+    transform: translateY(-1px);
+}
+
+.btn-info {
+    background: var(--secondary);
+    color: var(--white);
+}
+
+.btn-info:hover {
+    background: #148A74;
+    color: var(--white);
+    transform: translateY(-1px);
+}
+
+.btn-sm {
+    padding: 0.3rem 0.7rem;
+    font-size: 0.78rem;
+}
+
+/* ── Forms ── */
+.form-label {
+    font-weight: 600;
+    font-size: 0.82rem;
+    color: var(--gray-600);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-bottom: 0.4rem;
+}
+
+.form-control,
+.form-select {
+    border: 1.5px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 0.55rem 0.9rem;
+    font-size: 0.9rem;
+    color: var(--gray-800);
+    background-color: var(--white);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(10, 110, 189, 0.12);
+    outline: none;
+}
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border-color: var(--danger);
+}
+
+.invalid-feedback {
+    font-size: 0.78rem;
+    color: var(--danger);
+    margin-top: 0.3rem;
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* ── Form wrapper ── */
+form {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    max-width: 680px;
+}
+
+/* ── Badges ── */
+.badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.35em 0.75em;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+}
+
+.bg-success { background-color: var(--success) !important; }
+.bg-danger  { background-color: var(--danger)  !important; }
+.bg-secondary { background-color: var(--gray-400) !important; }
+
+/* ── Alerts ── */
+.alert-success {
+    background: #D5F5E3;
+    border: none;
+    border-left: 4px solid var(--success);
+    color: var(--success);
+    border-radius: var(--radius);
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+/* ── Page header row ── */
+.d-flex.justify-content-between {
+    margin-bottom: 1.25rem;
+    align-items: center;
+}
+
+/* ── Back/action button row ── */
+.mt-3 {
+    margin-top: 1.25rem !important;
+    display: flex;
+    gap: 0.5rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    h1 { font-size: 1.3rem; }
+    form { padding: 1.25rem; }
+    .table thead { display: none; }
+    .table tbody td {
+        display: block;
+        text-align: right;
+        padding: 0.5rem 1rem;
+    }
+    .table tbody td::before {
+        content: attr(data-label);
+        float: left;
+        font-weight: 600;
+        color: var(--gray-800);
+    }
+}
